@@ -1,6 +1,7 @@
 # Wat doet de lighthouse test?
 Dit is een tool die je kan vinden onder het "Google Chrome inspecteren". Je hebt hier de optie om naar het lighthouse menu te gaan
 
+
 # Wat gebeurd er met de site wanneer je deze test uitvoerd? 
 
 Als allereerst had ik de test uitgevoerd via chrome, alleen had ik deze niet goed toegepast omdat ik alle opties nog aan had staan naast de accessibility. Het was overbodig, alleen kon ik in een keer zien dat deze site allerlei problemen heeft. Echter hoef ik op dit moment niet te kijken naar preformance, best practices, SEO & PWA. Ondanks dat het ook erg problematisch eruit ziet (yikes). Ik ga me verder verdiepen in het kopje Accessibility.
@@ -19,4 +20,38 @@ Echter nadat deze scan was afgerond had de accessibility een score van 90/100, w
 
 ## Wat kan er beter?
 
+Tijdens het scannen met de Lighthouse komen er ook punten naar voren waaruit je kan zien welke problemen zich voortdoen, hiernaast krijg je er van Lighthouse ook een uitleg bij. Er komen in deze scan uiteindelijk 3 problemen voor
+
+
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/9nXiG5Q.png">
+
+- Wat houd het probleem in?
+  Wat hier eigenlijk gebeurd is dat de knop in dit geval geen alternatieve tekst heeft, dit kan er voor 
+  zorgen dat onder andere blinde of slechtziende gebruikers niet geinformeerd worden over de functie van 
+  de afbeelding
+
+  - Hoe kan je het oplossen?
+    Het zou helpen om in de code de afbeelding een logische alternatieve tekst te geven, 
+    aan de teskt 
+    hierboven blijkt al dat deze helemaal niet bestaat. 
+
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/SxwIrtI.png">
+
+Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus gebruikt om je zoekresultaten te vinden. Wat zou een logische term zijn om dit te beschrijven? Denk aan termen als: Zoek, zoeken, zoek op of in het engels search. 
+
+***
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sCD3l59.png">
+
+- Wat houd het probleem in?
+  Wat hier eigenlijk gebeurd is dat de knop in dit geval geen alternatieve tekst heeft, dit kan er voor 
+  zorgen dat onder andere blinde of slechtziende gebruikers niet geinformeerd worden over de functie van 
+  de afbeelding
+
+  - Hoe kan je het oplossen?
+    Het zou helpen om in de code de afbeelding een logische alternatieve tekst te geven, 
+    aan de teskt 
+    hierboven blijkt al dat deze helemaal niet bestaat. 
+
 #### Bronnen
+https://dequeuniversity.com/rules/axe/4.7/input-image-alt
+https://www.speeleiland.nl/
