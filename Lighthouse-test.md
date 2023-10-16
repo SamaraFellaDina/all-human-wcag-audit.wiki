@@ -1,5 +1,22 @@
 # Wat doet de lighthouse test?
+Dit is een tool die je kan vinden onder het "Google Chrome inspecteren". Je hebt hier de optie om naar het lighthouse menu te gaan
 
-# Wat gebeurd er met de site wanneer je deze test uitvoerd?
+# Wat gebeurd er met de site wanneer je deze test uitvoerd? 
 
-# Wat kan er beter?
+Als allereerst had ik de test uitgevoerd via chrome, alleen had ik deze niet goed toegepast omdat ik alle opties nog aan had staan naast de accessibility. Het was overbodig, alleen kon ik in een keer zien dat deze site allerlei problemen heeft. Echter hoef ik op dit moment niet te kijken naar preformance, best practices, SEO & PWA. Ondanks dat het ook erg problematisch eruit ziet (yikes). Ik ga me verder verdiepen in het kopje Accessibility.
+
+<img width="300" alt="Screenshot Lighthouse compleet" src="https://i.imgur.com/0aOIfNn.png">
+
+# Accessibility
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/95v9UPw.png">
+
+Nadat ik een complete test had gedaan heb ik nu alleen gekeken naar de accessibility. Als je naar deze afbeelding kijkt zie je al dat er tijdens het scannen veel problemen worden geanalyseerd (rechts bovenin). 
+
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/RdfPBKk.png">
+
+Echter nadat deze scan was afgerond had de accessibility een score van 90/100, wat mij nogal verbaasde. Ik had verwacht dat de site minder toegankelijk zou zijn. Toch is het opmerkelijk dat de twee scans van elkaar verschillen. Dus de eerste scan waarbij alles door Lighthouse word geanalyseerd, kreeg de accessibility een score van 77/100, maar nu ineens 90/100. Opmerkelijk, echter zijn er desondanks dat een aantal dingen mis. 
+
+
+## Wat kan er beter?
+
+#### Bronnen
