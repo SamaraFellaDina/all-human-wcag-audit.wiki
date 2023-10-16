@@ -61,7 +61,33 @@ Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus ge
 
     * Hoe je het **wel** wilt
 
+
+      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/SfgpOOm.png">
+
+
+
     * Hoe je het **niet** wilt
+
+      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/r9D1QYr.png">
+
+      of
+
+      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sQyTbXz.png">
+
+
+***
+
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/HE1pfch.png">
+
+* Wat houd het probleem in?
+  Wat hier eigenlijk gebeurd is dat de knop in dit geval geen alternatieve tekst heeft, dit kan er voor 
+  zorgen dat onder andere blinde of slechtziende gebruikers niet geinformeerd worden over de functie van 
+  de afbeelding
+
+  * Hoe kan je het oplossen?
+    Het zou helpen om in de code de afbeelding een logische alternatieve tekst te geven, 
+    aan de teskt 
+    hierboven blijkt al dat deze helemaal niet bestaat. 
 
 
 # Bronnen
