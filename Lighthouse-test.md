@@ -64,7 +64,7 @@ Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus ge
     * Hoe je het **niet** wilt
 
 
-#### Bronnen
+### Bronnen
 https://dequeuniversity.com/rules/axe/4.7/input-image-alt
 https://dequeuniversity.com/rules/axe/4.7/color-contrast
 https://www.speeleiland.nl/
