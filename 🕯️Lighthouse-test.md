@@ -108,8 +108,11 @@ Naast dat ik nu speeleiland heb geanalyseerd, leek het me goed om naar een ander
 
 <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/pgjUchj.png">
 
-Uiteindelijk na het scannen is (verbazingwekkend genoeg) de accessibility erg goed. Na het bekijken van de punten, zag ik dat het beetje hetzelfde overeenkwam als bij (Speeleiland.nl](https://www.speeleiland.nl/), toch wou ik nog een puntje achterna.
+Uiteindelijk na het scannen is (verbazingwekkend genoeg) de accessibility erg goed. Na het bekijken van de punten, zag ik dat het beetje hetzelfde overeenkwam als bij (Speeleiland.nl](https://www.speeleiland.nl/), toch wou ik nog aantal puntjes achterna.
+
+### Wat kan er beter?
 
 ## accessibility van een echt problematische site
 Ik had gedacht dat mijn eigen portfolio site problematisch genoeg zou zijn, maar toch wil ik naar een site kijken die echt slecht functioneel is wat betreft accessibility.
 
+### Wat kan er beter?
