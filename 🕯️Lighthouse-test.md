@@ -4,9 +4,18 @@ Dit is een tool die je kan vinden onder het "Google Chrome inspecteren". Je hebt
 
 # Wat gebeurd er met de site wanneer je deze test uitvoerd? 
 
+Ik ga de site [Speeleiland.nl](https://www.speeleiland.nl/) testen op de lighthouse methode, hieronder kan je zien welke desbetreffende site word getest.
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/Qx1L88I.png">
+
+> Jaaja... heel veel toeters en bellen op deze site
+
+
 Als allereerst had ik de test uitgevoerd via chrome, alleen had ik deze niet goed toegepast omdat ik alle opties nog aan had staan naast de accessibility. Het was overbodig, alleen kon ik in een keer zien dat deze site allerlei problemen heeft. Echter hoef ik op dit moment niet te kijken naar preformance, best practices, SEO & PWA. Ondanks dat het ook erg problematisch eruit ziet (yikes). Ik ga me verder verdiepen in het kopje Accessibility.
 
 <img width="300" alt="Screenshot Lighthouse compleet" src="https://i.imgur.com/0aOIfNn.png">
+
+> Op deze afbeelding kan je dus alle resultaten zien. Echter focussen we nu op het kopje accessibility, die in dit geval een 77/100 scoort
 
 # Accessibility
 <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/95v9UPw.png">
@@ -89,4 +98,9 @@ Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus ge
     aan de teskt 
     hierboven blijkt al dat deze helemaal niet bestaat. 
 
+
+## accessibility van mijn eigen portfolio site
+Naast dat ik nu speeleiland heb geanalyseerd, leek het me goed om naar een andere site te kijken. Ik wil graag kijken hoe het resultaat eruit zien bij een site die waarschijnlijk nog minder goed verzorgd is in het gebied van accessibility, dus waarom niet kijken naar mijn eigen portfolio site. Goed voor mijn eigen feedback en dan kan ik mezelf roasten. 
+
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/ycKq3F8.png">
 
