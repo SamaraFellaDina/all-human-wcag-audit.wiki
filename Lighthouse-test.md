@@ -25,12 +25,12 @@ Tijdens het scannen met de Lighthouse komen er ook punten naar voren waaruit je 
 
 <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/9nXiG5Q.png">
 
-- Wat houd het probleem in?
+* Wat houd het probleem in?
   Wat hier eigenlijk gebeurd is dat de knop in dit geval geen alternatieve tekst heeft, dit kan er voor 
   zorgen dat onder andere blinde of slechtziende gebruikers niet geinformeerd worden over de functie van 
   de afbeelding
 
-  - Hoe kan je het oplossen?
+  * Hoe kan je het oplossen?
     Het zou helpen om in de code de afbeelding een logische alternatieve tekst te geven, 
     aan de teskt 
     hierboven blijkt al dat deze helemaal niet bestaat. 
@@ -42,16 +42,29 @@ Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus ge
 ***
 <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sCD3l59.png">
 
-- Wat houd het probleem in?
-  Wat hier eigenlijk gebeurd is dat de knop in dit geval geen alternatieve tekst heeft, dit kan er voor 
-  zorgen dat onder andere blinde of slechtziende gebruikers niet geinformeerd worden over de functie van 
-  de afbeelding
+* Wat houd het probleem in?
+  Er zijn verschillende elementen die een laag contrast blijken te hebben, dat betekend dat het kleurverschil tussen twee elementen niet erg duidelijk 
+  overeen komen. Dit zijn een aantal voorbeelden die Lighthouse heeft geanalyseerd op de speeleiland website
 
-  - Hoe kan je het oplossen?
-    Het zou helpen om in de code de afbeelding een logische alternatieve tekst te geven, 
-    aan de teskt 
-    hierboven blijkt al dat deze helemaal niet bestaat. 
+  <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/b4CjTT0.png">
+
+  In de genoemde voorbeelden zie je dat de kleuren niet duidelijk overeen komen, sommige woorden vallen dan ook moeilijk te zien. 
+  **Waarom is dit niet handig?** Het is niet fijn voor mensen die slechtzien of blind zijn, omdat voor deze groep woorden en/of elementen slecht te 
+  onderscheiden zijn met de achtergrond en/of andere elementen. In het voorbeeld zie je ook de term "cookiewet" dit is voor iemand die slechtziend is 
+  lastig te lezen, waardoor informatie krijgen moeilijker word omdat deze informatie moeilijker te vinden is.
+
+
+
+  * Hoe kan je het oplossen?
+    Het is handig om te kijken wanneer de ratio goed is. daarvoor kan je ook google chrome gebruiken om dit te checken. Wanneer je veel witte typografie 
+    gebruikt is het handig om duidelijke felle en/of donkere kleuren te gebruiken om dit onderscheid groot te maken.
+
+    * Hoe je het **wel** wilt
+
+    * Hoe je het **niet** wilt
+
 
 #### Bronnen
 https://dequeuniversity.com/rules/axe/4.7/input-image-alt
+https://dequeuniversity.com/rules/axe/4.7/color-contrast
 https://www.speeleiland.nl/
