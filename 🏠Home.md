@@ -7,6 +7,6 @@ Daarom heb ik voor de site [Speeleiland.nl](https://www.speeleiland.nl/) gekozen
 
 # Testen
 
-- [The Lighthouse test](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%95%AF%EF%B8%8FLighthouse-test)
-- [De handmatige test](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%91%8CHandmatige-test)
+- [🕯️Lighthouse test](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%95%AF%EF%B8%8FLighthouse-test)
+- [👌Handmatige test](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%91%8CHandmatige-test)
 
