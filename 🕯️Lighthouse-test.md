@@ -100,7 +100,7 @@ Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus ge
 
 
 ## accessibility van mijn eigen portfolio site
-Naast dat ik nu speeleiland heb geanalyseerd, leek het me goed om naar een andere site te kijken. Ik wil graag kijken hoe het resultaat eruit zien bij een site die waarschijnlijk nog minder goed verzorgd is in het gebied van accessibility, dus waarom niet kijken naar mijn eigen portfolio site. Goed voor mijn eigen feedback en dan kan ik mezelf roasten. 
+Naast dat ik nu speeleiland heb geanalyseerd, leek het me goed om naar een andere site te kijken. Ik wil graag kijken hoe het resultaat eruit zien bij een site die waarschijnlijk nog minder goed verzorgd is in het gebied van accessibility, dus waarom niet kijken naar [mijn eigen portfolio site](https://samarafelladina.com/). Goed voor mijn eigen feedback en dan kan ik mezelf roasten. 
 
-<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/ycKq3F8.png">
+<img width="500" alt="site Samarafelladina" src="https://i.imgur.com/ycKq3F8.png">
 
