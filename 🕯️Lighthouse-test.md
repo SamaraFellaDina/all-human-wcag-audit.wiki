@@ -100,7 +100,9 @@ Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus ge
 
 
 ## accessibility van mijn eigen portfolio site
-Naast dat ik nu speeleiland heb geanalyseerd, leek het me goed om naar een andere site te kijken. Ik wil graag kijken hoe het resultaat eruit zien bij een site die waarschijnlijk nog minder goed verzorgd is in het gebied van accessibility, dus waarom niet kijken naar [mijn eigen portfolio site](https://samarafelladina.com/). Goed voor mijn eigen feedback en dan kan ik mezelf roasten. 
+Naast dat ik nu speeleiland heb geanalyseerd, leek het me goed om naar een andere site te kijken. Ik wil graag kijken hoe het resultaat eruit ziet bij een site die waarschijnlijk nog minder goed verzorgd is in het gebied van accessibility, dus waarom niet kijken naar [mijn eigen portfolio site](https://samarafelladina.com/). Goed voor mijn eigen feedback en dan kan ik mezelf roasten. 
 
 <img width="500" alt="site Samarafelladina" src="https://i.imgur.com/ycKq3F8.png">
+
+> Tijdens het bouwen van deze site heb ik gebruik gemaakt van Elementor, met heel weinig voorkennis. Waardoor nu te zien valt dat ik veel dingen niet goed heb hanteerd aan deze site. Als grafisch vormgever denk je alleen maar "mooi" en niet wat is handig
 
