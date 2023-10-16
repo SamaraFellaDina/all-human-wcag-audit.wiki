@@ -108,7 +108,7 @@ Naast dat ik nu speeleiland heb geanalyseerd, leek het me goed om naar een ander
 
 <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/pgjUchj.png">
 
-Uiteindelijk na het scannen is (verbazingwekkend genoeg) de accessibility erg goed. Na het bekijken van de punten, zag ik dat het beetje hetzelfde overeenkwam als bij (Speeleiland.nl](https://www.speeleiland.nl/), toch wou ik nog aantal puntjes achterna.
+Uiteindelijk na het scannen is (verbazingwekkend genoeg) de accessibility erg goed. Na het bekijken van de punten, zag ik dat het beetje hetzelfde overeenkwam als bij [Speeleiland.nl](https://www.speeleiland.nl/), toch wou ik nog aantal puntjes achterna.
 
 ### Wat kan er beter?
 
