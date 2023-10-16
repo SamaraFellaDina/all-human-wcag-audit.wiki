@@ -106,3 +106,10 @@ Naast dat ik nu speeleiland heb geanalyseerd, leek het me goed om naar een ander
 
 > Tijdens het bouwen van deze site heb ik gebruik gemaakt van Elementor, met heel weinig voorkennis. Waardoor nu te zien valt dat ik veel dingen niet goed heb hanteerd aan deze site. Als grafisch vormgever denk je alleen maar "mooi" en niet wat is handig
 
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/pgjUchj.png">
+
+Uiteindelijk na het scannen is (verbazingwekkend genoeg) de accessibility erg goed. Na het bekijken van de punten, zag ik dat het beetje hetzelfde overeenkwam als bij (Speeleiland.nl](https://www.speeleiland.nl/), toch wou ik nog een puntje achterna.
+
+## accessibility van een echt problematische site
+Ik had gedacht dat mijn eigen portfolio site problematisch genoeg zou zijn, maar toch wil ik naar een site kijken die echt slecht functioneel is wat betreft accessibility.
+
