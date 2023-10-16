@@ -1,6 +1,11 @@
 # Wat doet de lighthouse test?
-Dit is een tool die je kan vinden onder het "Google Chrome inspecteren". Je hebt hier de optie om naar het lighthouse menu te gaan
+Dit is een tool die je kan vinden onder het "Google Chrome inspecteren". Je hebt hier de optie om naar het lighthouse menu te gaan. Maar wat doet deze tool nou eigenlijk? Met deze tool word er naar verschillende factoren gekeken en beoordeeld. Met deze tool kan je onder andere kijken naar de accessibility. Er word dan gekeken of de site goed functioneerd voor mensen die het web anders ervaren en gebruiken. Denk aan mensen die blink of doof zijn, of zijn armen niet gemakkelijk kan gebruiken. 
 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/aFA0TIG.png">
+
+Google heeft dus een tool genaamd Lighthouse, zij hebben verder ook haarfijn uitgelegd op welke factoren er word gechecked. Deze zal ik hieronder ook normeren en uitleggen
+
+> HIER MOET WAT
 
 # Wat gebeurd er met de site wanneer je deze test uitvoerd? 
 
