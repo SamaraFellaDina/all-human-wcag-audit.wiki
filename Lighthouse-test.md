@@ -15,7 +15,7 @@ Nadat ik een complete test had gedaan heb ik nu alleen gekeken naar de accessibi
 
 <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/RdfPBKk.png">
 
-Echter nadat deze scan was afgerond had de accessibility een score van 90/100, wat mij nogal verbaasde. Ik had verwacht dat de site minder toegankelijk zou zijn. Toch is het opmerkelijk dat de twee scans van elkaar verschillen. Dus de eerste scan waarbij alles door Lighthouse word geanalyseerd, kreeg de accessibility een score van 77/100, maar nu ineens 90/100. Opmerkelijk, echter zijn er desondanks dat een aantal dingen mis. 
+Echter nadat deze scan was afgerond had de accessibility een score van 90/100, wat mij nogal verbaasde. Ik had verwacht dat de site minder toegankelijk zou zijn. Toch is het opmerkelijk dat de twee scans van elkaar verschillen. Dus de eerste scan waarbij alles door Lighthouse word geanalyseerd, kreeg de accessibility een score van 77/100. maar wanneer ik alleen test op accessibility, ineens een score van 90/100. Opmerkelijk, echter zijn er desondanks dat een aantal dingen mis. 
 
 
 ## Wat kan er beter?
