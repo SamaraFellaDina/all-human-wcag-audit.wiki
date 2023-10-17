@@ -148,11 +148,19 @@ Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is oo
 
 ***
 
-<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/P5SD2vc.png">
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/o29X7ti.png">
+
+* Wat houd het probleem in?
+  Hier word eigenlijk verteld dat je het scherm niet doet aan "magnification". Dat houd dus in dat je geen vergrootglas kan gebruiken op een site. Je kan 
+  overgens de site wel vergroten, maar toch door deze functie te blokkkeren maakt het voor sommige mensen lastig. Denk aan mensen die slechtzien zijn.
+
+  * Hoe kan je het oplossen?
+    simpel, je kan de code zo maken dat deze functie niet word geblokkeerd. Nu staat er in de code *[user-scalable="no"]*. Dit moet eigenlijk veranderd 
+    worden naar *[user-scalable="yes"]*, om dit weer toegankelijk te maken
 
 ***
 
-<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/P5SD2vc.png">
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/jaRfGGB.png">
 
 ***
 
