@@ -199,9 +199,4 @@ Dit probleem hebben we eerder geconstateerd op de site van [Speeleiland.nl](http
       <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sQyTbXz.png">
 
 
-***
-
-<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/HE1pfch.png">
-
-
 
