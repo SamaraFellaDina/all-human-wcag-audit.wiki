@@ -42,7 +42,7 @@ De volgorde gaat dus zo:
 > ja dat is niet echt toegankelijk
 
 
-#### Wat kan er beter?
+##### Wat kan er beter?
 
 Alles. Als het aan mij lag mocht je (wat heel logisch is) beginnen met de header. Hierin kan je eigenlijk snel kiezen naar welke categorie games je wilt. Verder heeft de siteinfo ook niet een erg grote prioriteit, er staat alleen wat info in over contact, voor ouders, de cookiewet en meer. Daarom zou ik nadat je de header hebt gehad, naar de game lijsten gaan waarna je naar de footer gaat. 
 
