@@ -3,9 +3,7 @@ Dit is een tool die je kan vinden onder het "Google Chrome inspecteren". Je hebt
 
 <img width="500" alt="Speeleiland site" src="https://i.imgur.com/aFA0TIG.png">
 
-Google heeft dus een tool genaamd [Lighthouse](https://developer.chrome.com/docs/lighthouse/accessibility/), zij hebben verder ook haarfijn uitgelegd op welke factoren er word gechecked. Deze zal ik hieronder ook normeren en uitleggen
-
-> HIER MOET WAT
+Google heeft dus een tool genaamd [Lighthouse](https://developer.chrome.com/docs/lighthouse/accessibility/), zij hebben verder ook haarfijn uitgelegd op welke factoren er word gechecked. 
 
 # Wat gebeurd er met de site wanneer je deze test uitvoerd? 
 
