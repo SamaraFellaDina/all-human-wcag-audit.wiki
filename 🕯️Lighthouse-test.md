@@ -123,7 +123,7 @@ Uiteindelijk na het scannen is (verbazingwekkend genoeg) de accessibility erg go
 > HIER MOET WAT
 
 ## accessibility van een echt problematische site
-Ik had gedacht dat mijn eigen portfolio site problematisch genoeg zou zijn, maar toch wil ik naar een site kijken die echt slecht functioneel is wat betreft accessibility. Ik ben daarom naar een site gaan kijken die gefocused is op een kleinere doelgroep, namelijk de site [tvdehoogkamp](tvdehoogkamp.nl). Het zegt waarschijnlijk ook helemaal niks, dit is namelijk een site die is bedoeld voor mensen die in de wijk hoogkamp wonen. Er is daarom een grotere kans dat dit minder professioneel is verzorgd. Zou dan de accessibility goed zijn?
+Ik had gedacht dat mijn eigen portfolio site problematisch genoeg zou zijn, maar toch wil ik naar een site kijken die echt slecht functioneel is wat betreft accessibility. Ik ben daarom naar een site gaan kijken die gefocused is op een kleinere doelgroep, namelijk de site [tvdehoogkamp](https://www.tvdehoogkamp.nl). Het zegt waarschijnlijk ook helemaal niks, dit is namelijk een site die is bedoeld voor mensen die in de wijk hoogkamp wonen. Er is daarom een grotere kans dat dit minder professioneel is verzorgd. Zou dan de accessibility goed zijn?
 
 <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/ABt6zo3.png">
 
