@@ -145,7 +145,7 @@ Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is oo
   overgens de site wel vergroten, maar toch door deze functie te blokkkeren maakt het voor sommige mensen lastig. Denk aan mensen die slechtzien zijn.
 
   * Hoe kan je het oplossen?
-    simpel, je kan de code zo maken dat deze functie niet word geblokkeerd. Nu staat er in de code *[user-scalable="no"]*. Dit moet eigenlijk veranderd 
+    simpel, je kan de code zo maken dat deze functie niet word geblokkeerd. Nu staat er in de code `[user-scalable="no"]`. Dit moet eigenlijk veranderd 
     worden naar `[user-scalable="yes"]`, om dit weer toegankelijk te maken
 
 ***
