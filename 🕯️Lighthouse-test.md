@@ -37,15 +37,11 @@ Tijdens het scannen met de Lighthouse komen er ook punten naar voren waaruit je 
 
 <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/9nXiG5Q.png">
 
-* Wat houd het probleem in?
-  Wat hier eigenlijk gebeurd is dat de knop in dit geval geen alternatieve tekst heeft, dit kan er voor 
-  zorgen dat onder andere blinde of slechtziende gebruikers niet geinformeerd worden over de functie van 
-  de afbeelding
+### Wat houd het probleem in?
+Wat hier eigenlijk gebeurd is dat de knop in dit geval geen alternatieve tekst heeft, dit kan er voor zorgen dat onder andere blinde of slechtziende gebruikers niet geinformeerd worden over de functie van de afbeelding
 
-  * Hoe kan je het oplossen?
-    Het zou helpen om in de code de afbeelding een logische alternatieve tekst te geven, 
-    aan de tekst 
-    hierboven blijkt al dat deze helemaal niet bestaat. 
+### Hoe kan je het oplossen?
+Het zou helpen om in de code de afbeelding een logische alternatieve tekst te geven, aan de tekst hierboven blijkt al dat deze helemaal niet bestaat. 
 
 <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/SxwIrtI.png">
 
@@ -54,9 +50,8 @@ Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus ge
 ***
 <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sCD3l59.png">
 
-* Wat houd het probleem in?
-  Er zijn verschillende elementen die een laag contrast blijken te hebben, dat betekend dat het kleurverschil tussen twee elementen niet erg duidelijk 
-  overeen komen. Dit zijn een aantal voorbeelden die Lighthouse heeft geanalyseerd op de speeleiland website
+### Wat houd het probleem in?
+Er zijn verschillende elementen die een laag contrast blijken te hebben, dat betekend dat het kleurverschil tussen twee elementen niet erg duidelijk overeen komen. Dit zijn een aantal voorbeelden die Lighthouse heeft geanalyseerd op de speeleiland website
 
   <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/b4CjTT0.png">
 
@@ -67,24 +62,22 @@ Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus ge
 
 
 
-  * Hoe kan je het oplossen?
-    Het is handig om te kijken wanneer de ratio goed is. daarvoor kan je ook google chrome gebruiken om dit te checken. Wanneer je veel witte typografie 
-    gebruikt is het handig om duidelijke felle en/of donkere kleuren te gebruiken om dit onderscheid groot te maken.
+### Hoe kan je het oplossen?
+Het is handig om te kijken wanneer de ratio goed is. daarvoor kan je ook google chrome gebruiken om dit te checken. Wanneer je veel witte typografie gebruikt is het handig om duidelijke felle en/of donkere kleuren te gebruiken om dit onderscheid groot te maken.
 
-    * Hoe je het **wel** wilt
+#### Hoe je het **wel** wilt
 
-
-      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/SfgpOOm.png">
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/SfgpOOm.png">
 
 
 
-    * Hoe je het **niet** wilt
+#### Hoe je het **niet** wilt
 
-      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/r9D1QYr.png">
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/r9D1QYr.png">
 
-      of
+of
 
-      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sQyTbXz.png">
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sQyTbXz.png">
 
 
 ## accessibility van mijn eigen portfolio site
@@ -102,12 +95,11 @@ Uiteindelijk na het scannen is (verbazingwekkend genoeg) de accessibility erg go
 
 <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/ZjA67lE.png">
 
-* Wat houd het probleem in?
-  Het id in de code word meerdere keren gebruikt, waardoor iemand die blind(doof) is de verschillende elementen niet goed uit elkaar kan houden omdat ze 
-  hetzelfde id gebruiken
+#### Wat houd het probleem in? 
+Het id in de code word meerdere keren gebruikt, waardoor iemand die blind(doof) is de verschillende elementen niet goed uit elkaar kan houden omdat ze hetzelfde id gebruiken
  
-  * Hoe kan je het oplossen?
-    Je kan de id's die zijn gedupliceerd een vervangende naam geven zodat dit overzichtelijker word
+#### Hoe kan je het oplossen?
+Je kan de id's die zijn gedupliceerd een vervangende naam geven zodat dit overzichtelijker word
 
 
 ## accessibility van een echt problematische site
@@ -129,37 +121,29 @@ Een score van 53/100?! Dat kan overduidelijk beter?
 
 Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is ook eerder besproken bij het analyseren van speeleiland. Dat kan je [hier](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%95%AF%EF%B8%8FLighthouse-test#wat-kan-er-beter) snel terugvinden. Het is belangrijk dat verschillende elementen en afbeeldingen een alternative tekst krijgen zodat mensen die slechtziend of blind zijn kunnen begrijpen over welke informatie/functies de desbetreffende atributten gaan. Wanneer je bijvoorbeeld een afbeelding geen alternatieve tekst geeft, kan iemand die een alternatieve tekst nodig heeft geen verduidelijking krijgen. 
 
-  * Hoe kan je het oplossen?
-   Het probleem is simpelweg dus op te lossen door een alternatieve tekst in elementen te implenmenteren. Zorg daarnaast voor dat dit logische benamingen 
-   zijn die het dus daadwerkelijk verduidelijken voor iemand. Het tweede kopje in de afbeelding verteld eigenlijk hetzelfde, alleen word er meer verteld 
-   over de knoppen op de site. Deze hebben namelijk ook geen alternatieve tekst, waardoor mensen niet begrijpen waar ze naartoe navigeren. Hiervoor moet 
-   je dus ook een logische alternatieve tekst implementeren.
+#### Hoe kan je het oplossen?
+Het probleem is simpelweg dus op te lossen door een alternatieve tekst in elementen te implenmenteren. Zorg daarnaast voor dat dit logische benamingen zijn die het dus daadwerkelijk verduidelijken voor iemand. Het tweede kopje in de afbeelding verteld eigenlijk hetzelfde, alleen word er meer verteld over de knoppen op de site. Deze hebben namelijk ook geen alternatieve tekst, waardoor mensen niet begrijpen waar ze naartoe navigeren. Hiervoor moet je dus ook een logische alternatieve tekst implementeren.
 
 
 ***
 
 <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/o29X7ti.png">
 
-* Wat houd het probleem in?
-  Hier word eigenlijk verteld dat je het scherm niet doet aan "magnification". Dat houd dus in dat je geen vergrootglas kan gebruiken op een site. Je kan 
-  overgens de site wel vergroten, maar toch door deze functie te blokkkeren maakt het voor sommige mensen lastig. Denk aan mensen die slechtzien zijn.
+#### Wat houd het probleem in?
+Hier word eigenlijk verteld dat je het scherm niet doet aan "magnification". Dat houd dus in dat je geen vergrootglas kan gebruiken op een site. Je kan overgens de site wel vergroten, maar toch door deze functie te blokkkeren maakt het voor sommige mensen lastig. Denk aan mensen die slechtzien zijn.
 
-  * Hoe kan je het oplossen?
-    simpel, je kan de code zo maken dat deze functie niet word geblokkeerd. Nu staat er in de code `[user-scalable="no"]`. Dit moet eigenlijk veranderd 
-    worden naar `[user-scalable="yes"]`, om dit weer toegankelijk te maken
+#### Hoe kan je het oplossen?
+simpel, je kan de code zo maken dat deze functie niet word geblokkeerd. Nu staat er in de code `[user-scalable="no"]`. Dit moet eigenlijk veranderd worden naar `[user-scalable="yes"]`, om dit weer toegankelijk te maken
 
 ***
 
 <img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/5ApX6ys.png">
 
-* Wat houd het probleem in?
-  Wat er eigenlijk word gezegd is dat er nooit een taal is aangegeven aan de tekst. De site staat in het Nederlands, maar in de HTML is dat nooit 
-  aangegeven. Dit kan ervoor zorgen dat iemand die doof, blind of geestelijke problemenen heeft het niet goed gaat begrijpen. Sommige gebruikers maken 
-  namelijk gebruik van een screen reader, dat is kortgezegd een functie die teksten voorleest en elementen beschrijft. Wanneer je geen taal hebt 
-  gespecificeerd zal de screen reader dit mogelijk op een verkeerde manier articuleren. 
+#### Wat houd het probleem in?
+Wat er eigenlijk word gezegd is dat er nooit een taal is aangegeven aan de tekst. De site staat in het Nederlands, maar in de HTML is dat nooit aangegeven. Dit kan ervoor zorgen dat iemand die doof, blind of geestelijke problemenen heeft het niet goed gaat begrijpen. Sommige gebruikers maken namelijk gebruik van een screen reader, dat is kortgezegd een functie die teksten voorleest en elementen beschrijft. Wanneer je geen taal hebt gespecificeerd zal de screen reader dit mogelijk op een verkeerde manier articuleren. 
 
-  * Hoe kan je het oplossen?
-    Het is erg belangrijk om de HTML te specificeren naar Nederlands. `<html lang="nl">`
+#### Hoe kan je het oplossen?
+Het is erg belangrijk om de HTML te specificeren naar Nederlands. `<html lang="nl">`
 
 ***
 
@@ -167,24 +151,23 @@ Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is oo
 
 Dit probleem hebben we eerder geconstateerd op de site van [Speeleiland.nl](https://www.speeleiland.nl/). Wat er eigenlijk gebeurd is dat sommige onderdelen niet goed contrast hebben met de achtergrond, waardoor mensen die blind of slechtziend zijn dit niet goed kunnen onderscheiden met andere elementen. 
 
- * Hoe kan je het oplossen?
-    Het is handig om te kijken wanneer de ratio goed is. daarvoor kan je ook google chrome gebruiken om dit te checken. Hierin kan je kijken naar of het 
-    contract tussen objecten daadwerkelijk goed is. Ook in Lighthouse word er precies geaceerd over welke objecten het gaat
+#### Hoe kan je het oplossen?
+Het is handig om te kijken wanneer de ratio goed is. daarvoor kan je ook google chrome gebruiken om dit te checken. Hierin kan je kijken naar of het contract tussen objecten daadwerkelijk goed is. Ook in Lighthouse word er precies geaceerd over welke objecten het gaat
 
-    * Hoe je het **wel** wilt
+##### Hoe je het **wel** wilt
 
-
-      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/SfgpOOm.png">
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/SfgpOOm.png">
 
 
 
-    * Hoe je het **niet** wilt
+##### Hoe je het **niet** wilt
 
-      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/r9D1QYr.png">
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/r9D1QYr.png">
 
-      of
+of
 
-      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sQyTbXz.png">
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sQyTbXz.png">
+
 
 
 
