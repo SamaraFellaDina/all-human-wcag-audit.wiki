@@ -131,8 +131,29 @@ Ik had gedacht dat mijn eigen portfolio site problematisch genoeg zou zijn, maar
 
 Nadat ik deze site heb gevonden ben ik natuurlijk even gaan kijken hoe goed de accessibility is. 
 
-<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/P5SD2vc.png">
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/P5SD2vc.png">
 
 Een score van 53/100?! Dat kan overduidelijk beter?
 
 ### Wat kan er beter?
+
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/Bmp8SGa.png">
+
+Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is ook eerder besproken bij het analyseren van speeleiland. Dat kan je [hier](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%95%AF%EF%B8%8FLighthouse-test#wat-kan-er-beter) snel terugvinden. Het is belangrijk dat verschillende elementen en afbeeldingen een alternative tekst krijgen zodat mensen die slechtziend of blind zijn kunnen begrijpen over welke informatie/functies de desbetreffende atributten gaan. Wanneer je bijvoorbeeld een afbeelding geen alternatieve tekst geeft, kan iemand die een alternatieve tekst nodig heeft geen verduidelijking krijgen. 
+
+  * Hoe kan je het oplossen?
+   Het probleem is simpelweg dus op te lossen door een alternatieve tekst in elementen te implenmenteren. Zorg daarnaast voor dat dit logische benamingen 
+   zijn die het dus daadwerkelijk verduidelijken voor iemand
+
+
+***
+
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/P5SD2vc.png">
+
+***
+
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/P5SD2vc.png">
+
+***
+
+<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/P5SD2vc.png">
