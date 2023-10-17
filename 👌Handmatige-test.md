@@ -80,6 +80,18 @@ Dit is de advertentie die net onder de header staat van de site.
 
 Dit is de code die bij de advertentie hoort, hier zie je dat het element wel een alternatieve tekst heeft. `alt="Advertisement"`. Ik ben trots op [speeleiland](www.speeleiland.nl) dat ze nu wel een alternatieve tekst hebben ingevoegd, maar deze is wel in het engels. Terwijl de `<html lang="nl">`, dus dat komt dan ook niet helemaal overeen.
 
+***
+Ik had met `crtl+F` de alt teksten opgezocht door `alt=` in te voeren, dan krijg je alles meteen te zien. Het waren er in totaal 5 objecten, waarvan ik de laatste 3 niet kan terugvinden op de site. Echter hebben sommige wel een alternatieve tekst, alleen zijn deze ook niet erg duidelijk.
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/TZJRNVy.png"> <br>
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/dzYAC2Z.png"> <br>
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/Vy1q1gq.png"> <br>
+
+
+
+
 ### interactive elements test
 
 ### headings and landmarks test
