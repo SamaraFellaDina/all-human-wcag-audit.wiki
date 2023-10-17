@@ -11,6 +11,7 @@ Wanneer je het artikel doorleest kom je een aantal onderdelen tegen die erg van 
 
 ## De A11y project
 Dit is een website die ook over accessibility net als bij de Lighthouse test. Het is hier alleen anders genomeerd. Je hebt hier ook een checklist met vragen waaraan een website moet voldoen. Die zal ik 
+>HIER MOET WAT
 
 ## De handmatige test
 
@@ -98,6 +99,8 @@ Ik had met `crtl+F` de alt teksten opgezocht door `alt=` in te voeren, dan krijg
 
 
 ### interactive elements test
+>HIER MOET WAT
 
 ### headings and landmarks test
+>HIER MOET WAT
 
