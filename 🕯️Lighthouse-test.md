@@ -5,7 +5,7 @@ Dit is een tool die je kan vinden onder het "Google Chrome inspecteren". Je hebt
 
 Google heeft dus een tool genaamd [Lighthouse](https://developer.chrome.com/docs/lighthouse/accessibility/), zij hebben verder ook haarfijn uitgelegd op welke factoren er word gechecked. 
 
-# Wat gebeurd er met de site wanneer je deze test uitvoerd? 
+# Wat gebeurd er met de site wanneer je de Lighthouse test uitvoerd? 
 
 Ik ga de site [Speeleiland.nl](https://www.speeleiland.nl/) testen op de lighthouse methode, hieronder kan je zien welke desbetreffende site word getest.
 
