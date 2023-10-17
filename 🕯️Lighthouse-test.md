@@ -156,7 +156,7 @@ Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is oo
 
   * Hoe kan je het oplossen?
     simpel, je kan de code zo maken dat deze functie niet word geblokkeerd. Nu staat er in de code *[user-scalable="no"]*. Dit moet eigenlijk veranderd 
-    worden naar *[user-scalable="yes"]*, om dit weer toegankelijk te maken
+    worden naar `[user-scalable="yes"]`, om dit weer toegankelijk te maken
 
 ***
 
@@ -169,7 +169,7 @@ Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is oo
   gespecificeerd zal de screen reader dit mogelijk op een verkeerde manier articuleren. 
 
   * Hoe kan je het oplossen?
-    Het is erg belangrijk om de HTML te specificeren naar Nederlands. *<html lang="nl">*
+    Het is erg belangrijk om de HTML te specificeren naar Nederlands. `<html lang="nl">`
 
 
 ***
