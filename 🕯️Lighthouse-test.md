@@ -103,6 +103,9 @@ Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus ge
     aan de teskt 
     hierboven blijkt al dat deze helemaal niet bestaat. 
 
+> HIER MOET WAT
+
+
 
 ## accessibility van mijn eigen portfolio site
 Naast dat ik nu speeleiland heb geanalyseerd, leek het me goed om naar een andere site te kijken. Ik wil graag kijken hoe het resultaat eruit ziet bij een site die waarschijnlijk nog minder goed verzorgd is in het gebied van accessibility, dus waarom niet kijken naar [mijn eigen portfolio site](https://samarafelladina.com/). Goed voor mijn eigen feedback en dan kan ik mezelf roasten. 
@@ -117,7 +120,19 @@ Uiteindelijk na het scannen is (verbazingwekkend genoeg) de accessibility erg go
 
 ### Wat kan er beter?
 
+> HIER MOET WAT
+
 ## accessibility van een echt problematische site
-Ik had gedacht dat mijn eigen portfolio site problematisch genoeg zou zijn, maar toch wil ik naar een site kijken die echt slecht functioneel is wat betreft accessibility.
+Ik had gedacht dat mijn eigen portfolio site problematisch genoeg zou zijn, maar toch wil ik naar een site kijken die echt slecht functioneel is wat betreft accessibility. Ik ben daarom naar een site gaan kijken die gefocused is op een kleinere doelgroep, namelijk de site [tvdehoogkamp](tvdehoogkamp.nl). Het zegt waarschijnlijk ook helemaal niks, dit is namelijk een site die is bedoeld voor mensen die in de wijk hoogkamp wonen. Er is daarom een grotere kans dat dit minder professioneel is verzorgd. Zou dan de accessibility goed zijn?
+
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/ABt6zo3.png">
+
+> Yikes...
+
+Nadat ik deze site heb gevonden ben ik natuurlijk even gaan kijken hoe goed de accessibility is. 
+
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/P5SD2vc.png">
+
+Een score van 53/100?! Dat kan overduidelijk beter?
 
 ### Wat kan er beter?
