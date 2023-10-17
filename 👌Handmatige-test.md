@@ -51,7 +51,34 @@ Hij kan dus beter zo:
 2. Body
 3. Footer
 
-### screenreader check test 
+
+
+### screenreader check test
+In deze test ga je kijken of de site wel op een goede manier is gelabeld. Tijdens de Lighthouse test is er ook meer verteld over een alternatieve tekst in een element. Dat is een tekst die een screenreader voorleest om een object te verduidelijken. Nu is de vraag of de objecten op deze site wellicht goed gelabeld zijn  
+
+#### kijken naar de labels/alt teksten van de site
+
+Door middel van de site te inspecteren heb ik even gekeken welke alt teksten er zijn. Veel van deze objecten hebben geen alt tekst nodig, omdat deze site veel teksten bevatten die dingen als "inloggen" gemakkelijk kan voorlezen aan de gebruiker. Echter zijn er wel een aantal gaatjes.
+
+***
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/3NN54K9.png">
+
+Hier zie je de zoekbalk van de site, in dit geval gaat het specifiek over de zoekknop. Hier kan je namelijk de volgende code zien die bij deze knop hoort
+
+```<input alt=" " src="/static/speeleiland/images/blank.gif" type="image">```
+
+`<input alt=" "` Dus ze hebben de moeite genomen om de code te plaatsen, maar de hebben de knop geen alternatieve tekst gegeven. Terwijl het eigenlijk een erg fijne functie is. Er zijn zoveel spelletjes, dan zou je er ook graag een willen opzoeken. Het is alleen nu niet duidelijk. 
+
+***
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/G8xF3Gn.png">
+
+Dit is de advertentie die net onder de header staat van de site.
+
+```<img src="https://s0.2mdn.net/simgad/6792468898842967465" alt="Advertisement" border="0" width="728" height="90" style="display:block">```
+
+Dit is de code die bij de advertentie hoort, hier zie je dat het element wel een alternatieve tekst heeft. `alt="Advertisement"`. Ik ben trots op [speeleiland](www.speeleiland.nl) dat ze nu wel een alternatieve tekst hebben ingevoegd, maar deze is wel in het engels. Terwijl de `<html lang="nl">`, dus dat komt dan ook niet helemaal overeen.
 
 ### interactive elements test
 
