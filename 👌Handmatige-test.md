@@ -11,4 +11,49 @@ Wanneer je het artikel doorleest kom je een aantal onderdelen tegen die erg van 
 
 ### keyboard navigatie test
 
+Met deze test word er gekeken of alles goed toegankelijk is wanneer je gebruik maakt van het toetsenbord.
+
+#### Verken de site met de tabtoets.
+
+Kijk of je met de tabtoets goed genavigeerd word door de site. is de volgorde logisch? Kom je langs alle elementen? Werkt alles met de tabtoets?
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/qpTudri.png">
+
+Nadat ik de test heb uitgeprobeerd, vallen mij een aantal dingen op. Als allereerst word er niet geselecteerd op de header. Als je naar de afbeelding kijkt heb je erg veel opties. Je kan selecteren op genre, inloggen, taal selecteren, filteren en zoeken. Toch word deze hele selectie totaal genegeerd, wat erg zonde is. Als je erover nadenkt is het een van de grotere functies van deze site, het is gemakkelijk zoeken en het is niet toegankelijk met de tab toets. 
+
+Echter krijg je eerst de optie om een advertentie weg te klikken met de tabtoets, waarna je meteen naar de footer gaat. 
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/yRDix8J.png">
+
+Zoals je kan zien staan daar een aantal hyperlinks met de overige siteinfo. Lijkt dat een goede volgorde te zijn? Het word nog erger!
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/DROGU3G.png">
+
+Waarna je de hele footer hebt doorgesnuffeld, ga je naar het middengedeelte van de pagina. Nu pas zie je eigenlijk een aantal spelletjes, maar je gaat alle spelletjes een voor een langs per categorie. Het was veel handiger geweest als je als allereerst de header kreeg waar alle spelletjes gecategoriseerd staat per genre, dan hoefde je niet de hele pagina door te tabben.
+
+***
+De volgorde gaat dus zo:
+1. Eerst krijg je de optie om een advertentie onderaan de header weg te klikken
+2. Waarna je naar de footer word gestuurd om meer te weten over de siteinfo
+3. Met tot slot dat je naar de lijsten aan games gaat om die per categorie door te tabben
+
+<img width="200" alt="Speeleiland site" src="https://media.giphy.com/media/1jkV16ysq9vAFN2hYN/giphy.gif">
+
+> ja dat is niet echt toegankelijk
+
+
 #### Wat kan er beter?
+
+Alles. Als het aan mij lag mocht je (wat heel logisch is) beginnen met de header. Hierin kan je eigenlijk snel kiezen naar welke categorie games je wilt. Verder heeft de siteinfo ook niet een erg grote prioriteit, er staat alleen wat info in over contact, voor ouders, de cookiewet en meer. Daarom zou ik nadat je de header hebt gehad, naar de game lijsten gaan waarna je naar de footer gaat. 
+
+Hij kan dus beter zo:
+1. Header
+2. Body
+3. Footer
+
+### screenreader check test 
+
+### interactive elements test
+
+### headings and landmarks test
+
