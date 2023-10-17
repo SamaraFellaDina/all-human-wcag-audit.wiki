@@ -46,7 +46,7 @@ Tijdens het scannen met de Lighthouse komen er ook punten naar voren waaruit je 
 
   * Hoe kan je het oplossen?
     Het zou helpen om in de code de afbeelding een logische alternatieve tekst te geven, 
-    aan de teskt 
+    aan de tekst 
     hierboven blijkt al dat deze helemaal niet bestaat. 
 
 <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/SxwIrtI.png">
@@ -89,24 +89,6 @@ Dit is het desbetreffende element waarover het gaat, deze afbeelding word dus ge
       <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sQyTbXz.png">
 
 
-***
-
-<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/HE1pfch.png">
-
-* Wat houd het probleem in?
-  Wat hier eigenlijk gebeurd is dat de knop in dit geval geen alternatieve tekst heeft, dit kan er voor 
-  zorgen dat onder andere blinde of slechtziende gebruikers niet geinformeerd worden over de functie van 
-  de afbeelding
-
-  * Hoe kan je het oplossen?
-    Het zou helpen om in de code de afbeelding een logische alternatieve tekst te geven, 
-    aan de teskt 
-    hierboven blijkt al dat deze helemaal niet bestaat. 
-
-> HIER MOET WAT
-
-
-
 ## accessibility van mijn eigen portfolio site
 Naast dat ik nu speeleiland heb geanalyseerd, leek het me goed om naar een andere site te kijken. Ik wil graag kijken hoe het resultaat eruit ziet bij een site die waarschijnlijk nog minder goed verzorgd is in het gebied van accessibility, dus waarom niet kijken naar [mijn eigen portfolio site](https://samarafelladina.com/). Goed voor mijn eigen feedback en dan kan ik mezelf roasten. 
 
@@ -120,7 +102,15 @@ Uiteindelijk na het scannen is (verbazingwekkend genoeg) de accessibility erg go
 
 ### Wat kan er beter?
 
-> HIER MOET WAT
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/ZjA67lE.png">
+
+* Wat houd het probleem in?
+  Het id in de code word meerdere keren gebruikt, waardoor iemand die blind(doof) is de verschillende elementen niet goed uit elkaar kan houden omdat ze 
+  hetzelfde id gebruiken
+ 
+  * Hoe kan je het oplossen?
+    Je kan de id's die zijn gedupliceerd een vervangende naam geven zodat dit overzichtelijker word
+
 
 ## accessibility van een echt problematische site
 Ik had gedacht dat mijn eigen portfolio site problematisch genoeg zou zijn, maar toch wil ik naar een site kijken die echt slecht functioneel is wat betreft accessibility. Ik ben daarom naar een site gaan kijken die gefocused is op een kleinere doelgroep, namelijk de site [tvdehoogkamp](https://www.tvdehoogkamp.nl). Het zegt waarschijnlijk ook helemaal niks, dit is namelijk een site die is bedoeld voor mensen die in de wijk hoogkamp wonen. Er is daarom een grotere kans dat dit minder professioneel is verzorgd. Zou dan de accessibility goed zijn?
