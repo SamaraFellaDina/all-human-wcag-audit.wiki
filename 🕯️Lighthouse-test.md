@@ -143,7 +143,9 @@ Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is oo
 
   * Hoe kan je het oplossen?
    Het probleem is simpelweg dus op te lossen door een alternatieve tekst in elementen te implenmenteren. Zorg daarnaast voor dat dit logische benamingen 
-   zijn die het dus daadwerkelijk verduidelijken voor iemand
+   zijn die het dus daadwerkelijk verduidelijken voor iemand. Het tweede kopje in de afbeelding verteld eigenlijk hetzelfde, alleen word er meer verteld 
+   over de knoppen op de site. Deze hebben namelijk ook geen alternatieve tekst, waardoor mensen niet begrijpen waar ze naartoe navigeren. Hiervoor moet 
+   je dus ook een logische alternatieve tekst implementeren.
 
 
 ***
@@ -171,7 +173,7 @@ Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is oo
   * Hoe kan je het oplossen?
     Het is erg belangrijk om de HTML te specificeren naar Nederlands. `<html lang="nl">`
 
-
 ***
 
-<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/5ApX6ys.png">
+https://i.imgur.com/ZxXiGCL.png
+
