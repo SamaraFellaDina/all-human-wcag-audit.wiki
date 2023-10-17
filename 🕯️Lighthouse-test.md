@@ -175,5 +175,33 @@ Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is oo
 
 ***
 
-https://i.imgur.com/ZxXiGCL.png
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/ZxXiGCL.png">
+
+Dit probleem hebben we eerder geconstateerd op de site van [Speeleiland.nl](https://www.speeleiland.nl/). Wat er eigenlijk gebeurd is dat sommige onderdelen niet goed contrast hebben met de achtergrond, waardoor mensen die blind of slechtziend zijn dit niet goed kunnen onderscheiden met andere elementen. 
+
+ * Hoe kan je het oplossen?
+    Het is handig om te kijken wanneer de ratio goed is. daarvoor kan je ook google chrome gebruiken om dit te checken. Hierin kan je kijken naar of het 
+    contract tussen objecten daadwerkelijk goed is. Ook in Lighthouse word er precies geaceerd over welke objecten het gaat
+
+    * Hoe je het **wel** wilt
+
+
+      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/SfgpOOm.png">
+
+
+
+    * Hoe je het **niet** wilt
+
+      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/r9D1QYr.png">
+
+      of
+
+      <img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/sQyTbXz.png">
+
+
+***
+
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/HE1pfch.png">
+
+
 
