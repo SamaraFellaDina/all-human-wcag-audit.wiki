@@ -160,8 +160,18 @@ Zoals je ziet is er weer een probleem bij de alt atributten. Dit onderdeel is oo
 
 ***
 
-<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/jaRfGGB.png">
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/5ApX6ys.png">
+
+* Wat houd het probleem in?
+  Wat er eigenlijk word gezegd is dat er nooit een taal is aangegeven aan de tekst. De site staat in het Nederlands, maar in de HTML is dat nooit 
+  aangegeven. Dit kan ervoor zorgen dat iemand die doof, blind of geestelijke problemenen heeft het niet goed gaat begrijpen. Sommige gebruikers maken 
+  namelijk gebruik van een screen reader, dat is kortgezegd een functie die teksten voorleest en elementen beschrijft. Wanneer je geen taal hebt 
+  gespecificeerd zal de screen reader dit mogelijk op een verkeerde manier articuleren. 
+
+  * Hoe kan je het oplossen?
+    Het is erg belangrijk om de HTML te specificeren naar Nederlands. *<html lang="nl">*
+
 
 ***
 
-<img width="300" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/P5SD2vc.png">
+<img width="500" alt="Screenshot Lighthouse loading" src="https://i.imgur.com/5ApX6ys.png">
