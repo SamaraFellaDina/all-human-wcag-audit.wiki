@@ -9,6 +9,11 @@ Naast de [Lighthouse test](https://github.com/SamaraFellaDina/all-human-wcag-aud
 
 Wanneer je het artikel doorleest kom je een aantal onderdelen tegen die erg van belang zijn tijdens het testen. Wat is er allemaal van belang tijdens deze testen? Het is belangrijk om verschillende aspecten te testen van een site. Sommige mensen ervaren het internet namelijk anders dan jou. Denk aan mensen die zijn arm(en) missen, die ervaren het anders dan iemand die wel armen heeft. Of mensen die doof of blind zijn. Iemand die blind of slechtziend is vangt informatie waarschijnlijk anders op dan jij. Daarom komen hieronder een aantal testen te staan die testen op de toegankelijkheid. Is [Speeleiland](www.speeleiland.nl) daarwerkelijk een goede toegankelijke website?
 
+## De A11y project
+Dit is een website die ook over accessibility net als bij de Lighthouse test. Het is hier alleen anders genomeerd. Je hebt hier ook een checklist met vragen waaraan een website moet voldoen. Die zal ik 
+
+## De handmatige test
+
 ### keyboard navigatie test
 
 Met deze test word er gekeken of alles goed toegankelijk is wanneer je gebruik maakt van het toetsenbord.
