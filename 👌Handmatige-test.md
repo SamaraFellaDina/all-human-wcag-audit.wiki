@@ -102,5 +102,25 @@ Ik had met `crtl+F` de alt teksten opgezocht door `alt=` in te voeren, dan krijg
 >HIER MOET WAT
 
 ### headings and landmarks test
->HIER MOET WAT
 
+Het is belangrijk dat een website goed gestructureerd is opgebouwd. Niet alleen voor frontenders, maar ook voor andere gebruikers. Daarom gaan we kijken naar verschillende elementen om dit uit te testen. 
+
+#### Hierarchie
+Er zijn bepaalde onderdelen die kunnen bepalen of een website een goede hierarchie heeft. Kijk bijvoorbeeld naar `h1` elementen. Zijn deze op de goede volgorde opgebouwd op de [speeleiland](www.speeleiland.nl) site?
+
+Laten we als eerst het `h1` element opzoeken. 
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/k3QpEWY.png">
+
+Hij is dus wellicht aanwezig, alleen kan je hem niet op de website terugvinden? Dat is niet erg handig dus. 
+
+***
+Je kan echter wel de `h2` elementen terugvinden op de pagina
+
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/iyTV5k9.png"> 
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/ANYWHvd.png"> 
+
+Je ziet dat de kopjes die hetzelfde worden vormgegeven een `h2` element gebruiken, dat zorgt voor een georganiseerde structuur
+
+***
+Is er dan ook een `h3` element aanwezig? Ja, maar eigenlijk niet. Het is eigenlijk hetzelfde principe als hij de `h1`. Je kan de elementen wel terugvinden in de code, maar niet op de site.
