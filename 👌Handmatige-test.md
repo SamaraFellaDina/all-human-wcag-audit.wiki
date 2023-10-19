@@ -160,7 +160,21 @@ Is er dan ook een `h3` element aanwezig? Ja, maar eigenlijk niet. Het is eigenli
 
 
 ## The A11y project
-Dit is een website die ook over accessibility net als bij de Lighthouse test. Het is hier alleen anders genomeerd. Je hebt hier ook een checklist met vragen waaraan een website moet voldoen. Die zal ik 
->HIER MOET WAT
+[The A11y project](https://www.a11yproject.com/) is een website die ook over accessibility net als bij de Lighthouse test. Het is hier alleen anders genomeerd. Je hebt hier ook een [checklist](https://www.a11yproject.com/checklist/) met vragen waaraan een website moet voldoen. Hierin kan je makkelijk zien of je website wellicht toegankelijk is.
 
 ### The A11y checklist
+Hieronder kan je zien wat ik allemaal heb ingevuld bij deze checklist.
+
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/Uv8xmuQ.png"><br> 
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/zsXsiiJ.png"><br> 
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/jAmtTnf.png"><br> 
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/ik1Qur7.png"><br> 
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/FAZJhGP.png"><br> 
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/is8VOsN.png"><br> 
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/tWYP3ll.png"><br> 
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/NBvbQI2.png"><br> 
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/jjZS7DO.png"><br> 
+<img width="300" alt="Speeleiland site" src=""><br> https://i.imgur.com/DNv5j76.png
+<img width="300" alt="Speeleiland site" src=""><br>
+<img width="300" alt="Speeleiland site" src=""><br>
+<img width="300" alt="Speeleiland site" src=""><br>
