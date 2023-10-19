@@ -95,7 +95,7 @@ Ik had met `crtl+F` de alt teksten opgezocht door `alt=` in te voeren, dan krijg
 #### test met een narrator
 Op Windows heb je een navigator die alle elementen op een site voorleest, laten we eens testen hoe dat verloopt. 
 
-Na een Narrator te hebben geinstalleerd, ben ik op de site gaan kijken. Alweer maakte ik gebruik van de tab-toets. Wat interessant was, omdat hij deze keer een andere volgorde aanhield dan bij de [tab test](). De volgorde ging nu zo:
+Na een Narrator te hebben geinstalleerd, ben ik op de site gaan kijken. Alweer maakte ik gebruik van de tab-toets. Wat interessant was, omdat hij deze keer een andere volgorde aanhield dan bij de [keyboard test](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%91%8CHandmatige-test#verken-de-site-met-de-tabtoets). De volgorde ging nu zo:
 
 1. Header
 2. Footer
@@ -104,7 +104,7 @@ Na een Narrator te hebben geinstalleerd, ben ik op de site gaan kijken. Alweer m
 De vorige keer hield hij een andere volgorde aan, interessant. Verder bestaat de site uit veel linkjes met tekst, dus de narrator kan deze gemakkelijk voorlezen. Echter kwam ik een knop tegen met geen goede alternatieve tekst. Dit element zijn we ook [hier]() tegengekomen. Ook waren een aantal elementen waarbij de narrator ook "containter" zei. Voor een gebruiker nogal onduidelijk en overbodig
 
 ##### Wat kan er beter?
-De website is eigenlijk al aardig goed opgebouwd aangezien de meeste elementen uit linkjes en geschreven tekst staat, dus leest de narrator gewoon de titel voor. Alleen zijn er dus een aantal elementen die niet (of onduidelijk) worden vernoemd. En weer loopt de volgorde erg raar als bij de [tab test]()
+De website is eigenlijk al aardig goed opgebouwd aangezien de meeste elementen uit linkjes en geschreven tekst staat, dus leest de narrator gewoon de titel voor. Alleen zijn er dus een aantal elementen die niet (of onduidelijk) worden vernoemd. En weer loopt de volgorde erg raar als bij de [keyboard test](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%91%8CHandmatige-test#kijken-naar-de-labelsalt-teksten-van-de-site)
 
 ### interactive elements test
 >HIER MOET WAT
