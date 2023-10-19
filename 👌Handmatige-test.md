@@ -107,7 +107,31 @@ De vorige keer hield hij een andere volgorde aan, interessant. Verder bestaat de
 De website is eigenlijk al aardig goed opgebouwd aangezien de meeste elementen uit linkjes en geschreven tekst staat, dus leest de narrator gewoon de titel voor. Alleen zijn er dus een aantal elementen die niet (of onduidelijk) worden vernoemd. En weer loopt de volgorde erg raar als bij de [keyboard test](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%91%8CHandmatige-test#kijken-naar-de-labelsalt-teksten-van-de-site)
 
 ### interactive elements test
->HIER MOET WAT
+In dit onderdeel word er gekeken of onderdelen wellicht een goede hover hebben om duidelijk over te komen. 
+
+Als voorbeeld heb je hier een afbeelding van een lijst met games. Wat gebeurd er als je eroverheen hovert?
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/bZY5mH0.png">
+
+Er komt dan een soort pop up te staan met een kleine beschrijving
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/CqBGVuO.png">
+
+Het is wel opvallend, aangezien het een groot object word, alleen is het een goed contrast? nee. Daarom zou ik denken dat sommige gebruikers er toch moete mee gaan hebben omdat de content er overeen komt met de rest van de site, waardoor het voor iemand die slechtziend is niet erg goed kan opvallen.
+
+***
+Laten we nog een voorbeeld pakken, hier heb je de header van de site.
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/E4IwZO8.png">
+
+Dit gebeurd er als je er met je muis overeen gaat.
+
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/E4IwZO8.png">
+
+Dit is al veel duidelijker dan het vorige voorbeeld Alleen lijkt de hover erg veel op de home knop, zou dat handig zijn? En toch lijkt het witte lettertype bij het oranje net geen lekker contrast te hebben. Er kan dus nog wel aan gewerkt worden.
+
+#### Wat kan er beter?
+Sommige visuele dingen hebben geen goed contrast, waardoor de informatie en tekst kan wegvallen. Sommige dingen vragen niet om veel aandacht, en andere niet goed genoeg. Er kan dus meet naar de kleur gekeken worden van de elementen om de berichten te verduidelijken.
 
 ### headings and landmarks test
 
