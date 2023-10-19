@@ -165,15 +165,15 @@ Is er dan ook een `h3` element aanwezig? Ja, maar eigenlijk niet. Het is eigenli
 ### The A11y checklist
 Hieronder kan je zien wat ik allemaal heb ingevuld bij deze checklist.
 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/Uv8xmuQ.png"><br> 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/zsXsiiJ.png"><br> 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/jAmtTnf.png"><br> 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/ik1Qur7.png"><br> 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/FAZJhGP.png"><br> 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/is8VOsN.png"><br> 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/tWYP3ll.png"><br> 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/NBvbQI2.png"><br> 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/DNv5j76.png"><br> 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/jjZS7DO.png"><br> 
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/Nyt68vc.png"><br>
-<img width="300" alt="Speeleiland site" src="https://i.imgur.com/819JURT.png"><br>
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/Uv8xmuQ.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/zsXsiiJ.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/jAmtTnf.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/ik1Qur7.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/FAZJhGP.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/is8VOsN.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/tWYP3ll.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/NBvbQI2.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/DNv5j76.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/jjZS7DO.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/Nyt68vc.png"><br>
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/819JURT.png"><br>
