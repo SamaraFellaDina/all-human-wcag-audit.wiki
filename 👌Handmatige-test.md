@@ -172,8 +172,14 @@ Hieronder kan je zien wat ik allemaal heb ingevuld bij deze checklist.
 <img width="500" alt="Speeleiland site" src="https://i.imgur.com/FAZJhGP.png"><br> 
 <img width="500" alt="Speeleiland site" src="https://i.imgur.com/is8VOsN.png"><br> 
 <img width="500" alt="Speeleiland site" src="https://i.imgur.com/tWYP3ll.png"><br> 
-<img width="500" alt="Speeleiland site" src="https://i.imgur.com/NBvbQI2.png"><br> 
+<img width="500" alt="Speeleiland site" src="https://i.imgur.com/NBvbQI2.png"><br>
+
+> Dit onderdeel was op deze site niet van toepassing.
+ 
 <img width="500" alt="Speeleiland site" src="https://i.imgur.com/DNv5j76.png"><br> 
+
+> De pagina had wel een formulier, alleen had ik die nog niet laten zien. Je hebt namelijk op de hoofdpagina een functie waar je kan inloggen/aanmelden
+
 <img width="500" alt="Speeleiland site" src="https://i.imgur.com/jjZS7DO.png"><br> 
 <img width="500" alt="Speeleiland site" src="https://i.imgur.com/Nyt68vc.png"><br>
 <img width="500" alt="Speeleiland site" src="https://i.imgur.com/819JURT.png"><br>
