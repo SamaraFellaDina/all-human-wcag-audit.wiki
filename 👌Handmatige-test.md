@@ -174,7 +174,6 @@ Hieronder kan je zien wat ik allemaal heb ingevuld bij deze checklist.
 <img width="300" alt="Speeleiland site" src="https://i.imgur.com/tWYP3ll.png"><br> 
 <img width="300" alt="Speeleiland site" src="https://i.imgur.com/NBvbQI2.png"><br> 
 <img width="300" alt="Speeleiland site" src="https://i.imgur.com/jjZS7DO.png"><br> 
-<img width="300" alt="Speeleiland site" src=""><br> https://i.imgur.com/DNv5j76.png
-<img width="300" alt="Speeleiland site" src=""><br>
-<img width="300" alt="Speeleiland site" src=""><br>
-<img width="300" alt="Speeleiland site" src=""><br>
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/DNv5j76.png"><br> 
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/Nyt68vc.png"><br>
+<img width="300" alt="Speeleiland site" src="https://i.imgur.com/819JURT.png"><br>
