@@ -175,6 +175,10 @@ Hieronder kan je zien wat ik allemaal heb ingevuld bij deze checklist.
 <img width="500" alt="Speeleiland site" src="https://i.imgur.com/NBvbQI2.png"><br>
 
 > Dit onderdeel was op deze site niet van toepassing.
+
+
+***
+
  
 <img width="500" alt="Speeleiland site" src="https://i.imgur.com/DNv5j76.png"><br> 
 
